@@ -1,0 +1,12 @@
+{
+  "name": "Pantry Priority",
+  "description": "A personal mobile pantry inventory app that tracks groceries, expiry dates, and staples using local storage and free barcode lookups.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "PWA",
+    "Offline Storage",
+    "Barcode Scanning"
+  ]
+}

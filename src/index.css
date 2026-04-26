@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F9F8F6;
+  --color-brand-primary: #059669; /* Emerald 600 */
+  --color-brand-dark: #065f46;    /* Emerald 800 */
+  --color-brand-slate: #0f172a;   /* Slate 900 */
+  
+  --color-status-fresh: #10b981;  /* Emerald 500 */
+  --color-status-near: #f59e0b;   /* Amber 500 */
+  --color-status-expired: #e11d48; /* Rose 600 */
+  --color-status-out: #94a3b8;    /* Slate 400 */
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-slate-800 font-sans;
+  }
+}
+
+.pantry-card {
+  @apply bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden transition-all;
+}
+
+.pantry-btn-primary {
+  @apply bg-brand-slate text-white px-6 py-3 rounded-xl font-medium active:scale-95 transition-all flex items-center justify-center gap-2 hover:bg-slate-800;
+}
+
+.pantry-btn-secondary {
+  @apply bg-white border border-slate-200 text-slate-600 px-6 py-3 rounded-xl font-medium active:scale-95 transition-all flex items-center justify-center gap-2 hover:bg-slate-50;
+}
+
+/* Custom scrollbar hide */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
